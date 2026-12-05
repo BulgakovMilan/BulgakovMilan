@@ -6,10 +6,11 @@ Medical student at Lomonosov Moscow State University (MSU) and independent devel
 
 | Project | What I build | Links |
 | --- | --- | --- |
+| MSU Navigator | Independent student-built university portal consolidating academic resources, searchable catalogs, course schedules and student-facing tools. Designed for medical students; not an official MSU website. | [Live website](https://navigator-msu.ru/) |
 | 3D Anatomy Learning Platform | Interactive anatomical atlas and Russian–Latin study materials; public educational demo, not an official MSU resource. | [Live demo](https://bulgakovmilan.github.io/) · [Public build](https://github.com/BulgakovMilan/BulgakovMilan.github.io) |
 | FORMA | Mobile-first presentation request and handoff workflow. | [Website](https://forma-slides.studio/) · [Repository](https://github.com/BulgakovMilan/forma-presentations) |
 | Latin-100 | Interactive Latin aphorism trainer for students. | [Live demo](https://bulgakovmilan.github.io/latin-100/) · [Repository](https://github.com/BulgakovMilan/latin-100) |
-| University education tools | Independent student-facing navigation and reference applications; development repositories are private. | In development and maintenance |
+| MSU Handbook | Separate access-controlled academic reference application for students. | Private access; source code is not public |
 
 ## Current focus
 
